@@ -9,6 +9,7 @@ import {
   Stack,
   Text,
   CodeBlock,
+  Span,
 } from "@chakra-ui/react";
 import { shikiAdapter } from "@/lib/shikiAdapter";
 import { useColorMode } from "@/components/ui/color-mode";
@@ -47,16 +48,20 @@ const About = () => {
         <Stack gap={4} mt={{ base: 3, md: 6 }}>
           <Text className="animate-on-scroll">
             I'm a software developer based in {location}. I build websites,
-            design solutions, and am open to collaboration.
+            design solutions, and I'm always open to collaboration.
           </Text>
           <Text className="animate-on-scroll">
-            Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorem,
-            delectus accusantium. Recusandae, veniam sit necessitatibus, laborum
-            illum dolorum obcaecati velit aspernatur non pariatur.
+            For the past {new Date().getFullYear() - 2018} years, I've developed
+            web applications for individuals and corporations across multiple
+            industries. From <Span fontWeight="bold">small-scale</Span> CRMs to{" "}
+            <Span fontWeight="bold">enterprise-grade</Span> healthcare systems,
+            I've had practical experience in converting client requirements into
+            production-ready apps.
           </Text>
           <Text className="animate-on-scroll">
-            Veniam sit necessitatibus, oluptas quidem delectus. Neque tempore
-            nostrum exercitationem.
+            I'm currently looking to expand my skill set and work with
+            stakeholders who can both challenge and cultivate me. If this sounds
+            like you, I'd love to talk about it!
           </Text>
         </Stack>
       </Box>
