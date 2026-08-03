@@ -38,6 +38,7 @@ import invision from "./invision.svg";
 import vite from "./vite.svg";
 import vscode from "./vscode.svg";
 import jquery from "./jquery.svg";
+import herd from "./herd.svg";
 
 export const logos = {
   react,
@@ -74,4 +75,5 @@ export const logos = {
   vite,
   vscode,
   jquery,
+  herd,
 };

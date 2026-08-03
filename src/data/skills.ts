@@ -48,6 +48,7 @@ const skillCategories: SkillCategory[] = [
       { label: "Vercel", logo: logos.vercel },
       { label: "Jira", logo: logos.jira },
       { label: "Vite", logo: logos.vite },
+      { label: "Laravel Herd", logo: logos.herd },
       { label: "VS Code", logo: logos.vscode },
     ],
   },
