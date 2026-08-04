@@ -6,7 +6,7 @@ export default {
   location: "Manila, Philippines",
   role: "Full-Stack Web Developer",
   focus: ["Software Development", "UI/UX", "Systems Design"],
-  hobbies: ["Working Out", "Formula 1"],
+  hobbies: ["Star Wars", "Working Out", "Formula 1"],
   taglines: [
     "I build websites",
     "I design solutions",
