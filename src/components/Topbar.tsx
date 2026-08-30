@@ -1,5 +1,4 @@
-import { Box, Heading, HStack } from "@chakra-ui/react";
-import { LuGlobe } from "react-icons/lu";
+import { Box, Heading, HStack, Image } from "@chakra-ui/react";
 import { ColorModeButton } from "@/components/ui/color-mode";
 import Me from "@/data/about";
 
@@ -16,7 +15,7 @@ const Topbar = () => {
       zIndex="2"
     >
       <Box px={2}>
-        <LuGlobe />
+        <Image src="/favicon.svg" alt="Logo" objectFit="contain" width="5" />
       </Box>
       <Heading fontWeight="medium" size="sm">
         {Me.name}
