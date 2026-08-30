@@ -1,80 +1,114 @@
 import type { Project } from "@/types/Project";
+import { projectScreens as pics } from "@/assets/projects";
 
 const projects: Project[] = [
   {
-    name: "Sample Project for my web developer portfolio",
-    description: "Lorem ipsum blah blah blah",
-    photo:
-      "https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80",
-    link: "#",
+    name: "Fuel Economy Tracker",
+    description:
+      "A personal project I created to help me keep track of my gas expenses and fuel economy figures over time.",
+    photo: pics.fueleconomy,
+    link: "https://fuel-economy-tracker.vercel.app/",
+    start: "2026",
+    skills: [
+      { label: "React" },
+      { label: "Chakra UI" },
+      { label: "Supabase" },
+      { label: "Vite" },
+      { label: "Vercel" },
+    ],
+  },
+  {
+    name: "Wordle Clone",
+    description:
+      "A clone of the popular Wordle game that I developed while learning React. Words are fetched from a random word API.",
+    photo: pics.wordle,
+    link: "https://wordle-clone-dfl.vercel.app/",
+    start: "2026",
+    skills: [
+      { label: "React" },
+      { label: "Chakra UI" },
+      { label: "REST API" },
+      { label: "Vite" },
+      { label: "Vercel" },
+    ],
+  },
+  {
+    name: "GameHub",
+    description:
+      "A web application that allows users to browse and search for video games using the RAWG Video Games Database API.",
+    photo: pics.gamehub,
+    link: "https://gamehub-dfl.vercel.app/",
+    start: "2026",
+    skills: [
+      { label: "React" },
+      { label: "Chakra UI" },
+      { label: "REST API" },
+      { label: "Vite" },
+      { label: "Vercel" },
+    ],
+  },
+  {
+    name: "My Portfolio",
+    description: "My personal portfolio site",
+    photo: pics.portfolio,
+    skills: [
+      { label: "React" },
+      { label: "Chakra UI" },
+      { label: "Vite" },
+      { label: "Vercel" },
+    ],
+  },
+  {
+    name: "Caspio AI Style Helper",
+    description:
+      "An AI-powered tool that converts customer mockups into an application-wide Caspio XML styling object using LLM-powered prompt engineering and OpenAI API integration techniques",
+    // photo:
+    start: "2026",
+    skills: [
+      { label: "Open AI" },
+      { label: "LLMs" },
+      { label: "Caspio" },
+      { label: "JavaScript" },
+      { label: "PHP" },
+      { label: "Bootstrap" },
+    ],
+  },
+  {
+    name: "JFM Professional Realty",
+    description: "",
+    start: "Sept 2018",
+    end: "Jun 2023",
+    skills: [{ label: "Laravel" }, { label: "Vue" }, { label: "Tailwind CSS" }],
+  },
+  {
+    name: "Fredley Group of Companies",
+    description: "Worked on the website for FGC",
+    photo: pics.fredleygroup,
+    link: "https://fredley.imaginewaresolutions.com/",
+    start: "2019",
+    end: "2022",
     skills: [
       {
-        label: "PHP",
+        label: "Laravel",
       },
       {
-        label: "Bootstrap",
+        label: "Tailwind CSS",
       },
       {
         label: "Vue.js",
       },
-      {
-        label: "React",
-      },
-      {
-        label: "Vercel",
-      },
-      {
-        label: "Supabase",
-      },
     ],
   },
   {
-    name: "Sample Project ",
-    description: "Lorem ipsum blah blah blah blah blah blah blah blah blah",
-    photo:
-      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?w=800&q=80",
-    link: "#",
-    start: "2019",
-    end: "2020",
+    name: "Flappy Samee",
+    description:
+      "A simple Flappy Bird clone built on an HTML Canvas with vanilla JS. Assets were designed by me.",
+    photo: pics.flappy,
     skills: [
-      {
-        label: "PHP",
-      },
-      {
-        label: "Bootstrap",
-      },
-      {
-        label: "Vercel",
-      },
-      {
-        label: "Supabase",
-      },
-    ],
-  },
-  {
-    name: "Another Sample Project",
-    description: "The quick brown fox jumps over the lazy brown dog",
-    photo:
-      "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80",
-  },
-  {
-    name: "Sample Project 2",
-    description: "Lorem ipsum blah blah blah blah blah blah",
-    photo:
-      "https://images.unsplash.com/photo-1613490493576-7fde63acd811?w=800&q=80",
-    link: "#",
-    start: "2024",
-    end: "",
-    skills: [
-      {
-        label: "PHP",
-      },
-      {
-        label: "Bootstrap",
-      },
-      {
-        label: "MySQL",
-      },
+      { label: "HTML" },
+      { label: "CSS" },
+      { label: "JavaScript" },
+      { label: "Canva" },
     ],
   },
 ];

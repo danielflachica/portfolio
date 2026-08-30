@@ -48,12 +48,13 @@ const ProjectCard = ({
 
       {/* Actual content, sits above both layers */}
       <Card.Body
+        className="bg-glass fade"
         pos="absolute"
         bottom={0}
         zIndex={1}
         h="auto"
         mt="auto"
-        className="bg-glass fade"
+        w="full"
       >
         <Card.Title mb="2">
           <Flex justifyContent="space-between" alignItems="flex-start" gap={4}>

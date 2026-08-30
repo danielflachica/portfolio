@@ -11,7 +11,7 @@ import {
 import { LuChevronLeft, LuChevronRight } from "react-icons/lu";
 
 const Projects = () => {
-  const projectsPerPage = useBreakpointValue({ base: 1, md: 3 }) ?? 1;
+  const projectsPerPage = useBreakpointValue({ base: 1, md: 2, xl: 3 }) ?? 1;
 
   return (
     <Box

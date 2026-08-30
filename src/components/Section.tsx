@@ -5,7 +5,6 @@ import {
   Flex,
   Heading,
   Separator,
-  Text,
   type BoxProps,
 } from "@chakra-ui/react";
 import { useColorMode } from "@/components/ui/color-mode";
@@ -33,7 +32,7 @@ const Section = ({
     <Box
       bg="bg"
       id={name}
-      px={{ base: 5, md: 20, xl: 80 }}
+      px={{ base: 5, md: 20, xl: 60 }}
       py={{ base: 5, md: 20 }}
       pos="relative"
       zIndex="1"
