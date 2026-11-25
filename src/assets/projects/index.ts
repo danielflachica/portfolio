@@ -4,6 +4,7 @@ import wordle from "./wordle.jpg";
 import flappy from "./flappy.jpg";
 import portfolio from "./portfolio.png";
 import gamehub from "./gamehub.png";
+import wishlist from "./wishlist.png";
 
 export const projectScreens = {
   fredleygroup,
@@ -12,4 +13,5 @@ export const projectScreens = {
   flappy,
   portfolio,
   gamehub,
+  wishlist,
 };

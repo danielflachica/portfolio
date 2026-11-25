@@ -3,6 +3,21 @@ import { projectScreens as pics } from "@/assets/projects";
 
 const projects: Project[] = [
   {
+    name: "Wishlist",
+    description:
+      "A simple wishlist app for friends and family during the holiday season.",
+    photo: pics.wishlist,
+    link: "https://wishlist-dfl.vercel.app/",
+    start: "2026",
+    skills: [
+      { label: "React" },
+      { label: "Chakra UI" },
+      { label: "Supabase" },
+      { label: "Vite" },
+      { label: "Vercel" },
+    ],
+  },
+  {
     name: "Fuel Economy Tracker",
     description:
       "A personal project I created to help me keep track of my gas expenses and fuel economy figures over time.",
