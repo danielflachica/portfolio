@@ -1,6 +1,6 @@
 {
-  "name": "Daniel Lachica's Portfolio",
-  "short_name": "DL Portfolio",
+  "name": "Daniel Lachica",
+  "short_name": "Daniel",
   "icons": [
     {
       "src": "/web-app-manifest-192x192.png",
@@ -15,7 +15,7 @@
       "purpose": "maskable"
     }
   ],
-  "theme_color": "#ffffff",
-  "background_color": "#ffffff",
+  "theme_color": "3C5466",
+  "background_color": "3C5466",
   "display": "standalone"
 }

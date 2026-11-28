@@ -1,5 +1,6 @@
-import { Box, Heading, HStack, Image } from "@chakra-ui/react";
+import { Box, Heading, HStack } from "@chakra-ui/react";
 import { ColorModeButton } from "@/components/ui/color-mode";
+import Avatar from "@/components/Avatar";
 import Me from "@/data/about";
 
 const Topbar = () => {
@@ -14,8 +15,8 @@ const Topbar = () => {
       pos="fixed"
       zIndex="2"
     >
-      <Box px={2}>
-        <Image src="/favicon.svg" alt="Logo" objectFit="contain" width="5" />
+      <Box px={2} display="flex" alignItems="center">
+        <Avatar />
       </Box>
       <Heading fontWeight="medium" size="sm">
         {Me.name}

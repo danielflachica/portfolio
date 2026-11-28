@@ -1,5 +1,6 @@
-import { CodeBlock, HStack, Image, Text } from "@chakra-ui/react";
+import { CodeBlock, HStack, Text } from "@chakra-ui/react";
 import { useColorMode } from "@/components/ui/color-mode";
+import Middot from "@/components/Middot";
 import { shikiAdapter } from "@/lib/shikiAdapter";
 import Me from "@/data/about";
 import Links from "@/data/links";
@@ -19,7 +20,7 @@ const Footer = () => {
     >
       <Text fontSize="md">&copy; {new Date().getFullYear()}</Text>
 
-      <Image src="/favicon.svg" alt="Logo" objectFit="contain" width="5" />
+      <Middot />
 
       <a href={Links.github.project} target="_blank">
         <CodeBlock.AdapterProvider value={shikiAdapter}>
