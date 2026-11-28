@@ -5,16 +5,16 @@
 
 .bg-glass:not(.fade) {
   background: rgba(255, 255, 255, 0) !important;
-  backdrop-filter: blur(24px) !important;
   -webkit-backdrop-filter: blur(24px) !important; /* Safari support */
+  backdrop-filter: blur(24px) !important;
 }
 
 .bg-glass.fade::before {
   content: "" !important;
   position: absolute !important;
   inset: 0 !important;
-  backdrop-filter: blur(24px) !important;
   -webkit-backdrop-filter: blur(24px) !important; /* Safari support */
+  backdrop-filter: blur(24px) !important;
   background: linear-gradient(
     to bottom,
     rgba(255, 255, 255, 0) 0%,
