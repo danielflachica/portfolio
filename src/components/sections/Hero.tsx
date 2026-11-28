@@ -17,7 +17,9 @@ import Middot from "../Middot";
 import IconLink from "../IconLink";
 import Me from "@/data/about";
 import Links from "@/data/links";
-import heroImg from "@/assets/hero_md.png";
+import hero700 from "@/assets/hero-700.webp";
+import hero1000 from "@/assets/hero-1000.webp";
+import hero1400 from "@/assets/hero-1400.webp";
 
 const Hero = ({ ...flexProps }: FlexProps) => {
   const twConfig: Options = {
@@ -117,7 +119,12 @@ const Hero = ({ ...flexProps }: FlexProps) => {
 
         <Box flex="1" pos="relative">
           <Image
-            src={heroImg}
+            src={hero1000}
+            srcSet={`${hero700} 700w, ${hero1000} 1000w, ${hero1400} 1400w`}
+            // rendered width ≈ height × (1400/1984): 28vh on mobile, 49vh on md+
+            sizes="(min-width: 768px) 49vh, 28vh"
+            fetchPriority="high"
+            decoding="async"
             alt={Me.name}
             pos="absolute"
             bottom="0"
