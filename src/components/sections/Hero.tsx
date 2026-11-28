@@ -69,16 +69,15 @@ const Hero = ({ ...flexProps }: FlexProps) => {
           </Heading>
           <Typewriter options={twConfig} />
           <Text textAlign={{ base: "center", md: "left" }}>
-            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec
-            pellentesque turpis mi, eu vehicula justo efficitur sed. Nunc et
-            pors sodales volutpat.
+            Full-stack developer with {new Date().getFullYear() - 2018} years of
+            experience turning client requirements into production-ready web
+            apps, from small-scale CRMs to enterprise-grade healthcare systems.
           </Text>
           <ButtonGroup
             colorPalette="primary"
             flexDirection={{ base: "column", sm: "row" }}
             gap={3}
           >
-            "
             <Button asChild>
               <a href="#projects">View my Work</a>
             </Button>
@@ -88,7 +87,10 @@ const Hero = ({ ...flexProps }: FlexProps) => {
               borderColor="primary.a30"
               _hover={{ bg: "none", color: "fg" }}
             >
-              <a href="#" download>
+              <a
+                href="https://drive.google.com/file/d/1fFNHQwsPhSAGqG-mfOku_VbpA6RqUp8G/view?usp=sharing"
+                target="_blank"
+              >
                 Download CV
               </a>
             </Button>
