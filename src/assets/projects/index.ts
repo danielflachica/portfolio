@@ -5,6 +5,7 @@ import flappy from "./flappy.jpg";
 import portfolio from "./portfolio.png";
 import gamehub from "./gamehub.png";
 import wishlist from "./wishlist.png";
+import jfm from "./jfm.webp";
 
 export const projectScreens = {
   fredleygroup,
@@ -14,4 +15,5 @@ export const projectScreens = {
   portfolio,
   gamehub,
   wishlist,
+  jfm,
 };

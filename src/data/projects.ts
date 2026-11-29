@@ -5,7 +5,7 @@ const projects: Project[] = [
   {
     name: "Wishlist",
     description:
-      "A simple wishlist app for friends and family during the holiday season.",
+      "A simple wishlist app for friends and family during the holiday season",
     photo: pics.wishlist,
     link: "https://wishlist-dfl.vercel.app/",
     start: "2026",
@@ -20,7 +20,7 @@ const projects: Project[] = [
   {
     name: "Fuel Economy Tracker",
     description:
-      "A personal project I created to help me keep track of my gas expenses and fuel economy figures over time.",
+      "A personal project I created to help me keep track of my gas expenses and fuel economy figures over time",
     photo: pics.fueleconomy,
     link: "https://fuel-economy-tracker.vercel.app/",
     start: "2026",
@@ -35,7 +35,7 @@ const projects: Project[] = [
   {
     name: "Wordle Clone",
     description:
-      "A clone of the popular Wordle game that I developed while learning React. Words are fetched from a random word API.",
+      "A clone of the popular Wordle game that I developed while learning React. Words are fetched from a random word API",
     photo: pics.wordle,
     link: "https://wordle-clone-dfl.vercel.app/",
     start: "2026",
@@ -50,9 +50,9 @@ const projects: Project[] = [
   {
     name: "GameHub",
     description:
-      "A web application that allows users to browse and search for video games using the RAWG Video Games Database API.",
+      "A web application that allows users to browse and search for video games using the RAWG Video Games Database API",
     photo: pics.gamehub,
-    link: "https://gamehub-dfl.vercel.app/",
+    link: "https://game-hub-dfl.vercel.app/",
     start: "2026",
     skills: [
       { label: "React" },
@@ -90,7 +90,9 @@ const projects: Project[] = [
   },
   {
     name: "JFM Professional Realty",
-    description: "",
+    description:
+      "A listings showcase for a Manila-based realtor featuring properties for sale and for lease across the Metro",
+    photo: pics.jfm,
     start: "Sept 2018",
     end: "Jun 2023",
     skills: [{ label: "Laravel" }, { label: "Vue" }, { label: "Tailwind CSS" }],
@@ -117,7 +119,7 @@ const projects: Project[] = [
   {
     name: "Flappy Samee",
     description:
-      "A simple Flappy Bird clone built on an HTML Canvas with vanilla JS. Assets were designed by me.",
+      "A simple Flappy Bird clone built on an HTML Canvas with vanilla JS. Assets were designed by me",
     photo: pics.flappy,
     skills: [
       { label: "HTML" },
