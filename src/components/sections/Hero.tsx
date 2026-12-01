@@ -20,6 +20,7 @@ import Links from "@/data/links";
 import hero700 from "@/assets/hero-700.webp";
 import hero1000 from "@/assets/hero-1000.webp";
 import hero1400 from "@/assets/hero-1400.webp";
+import { heroGradient } from "@/constants/hero";
 
 const Hero = ({ ...flexProps }: FlexProps) => {
   const twConfig: Options = {
@@ -38,16 +39,12 @@ const Hero = ({ ...flexProps }: FlexProps) => {
       pos="fixed"
       bg={{
         base: {
-          _light:
-            "radial-gradient(ellipse 80% 100% at 50% 115%, {colors.surfaceTonal.a50} 0, {colors.surfaceTonal.a70} 60%, transparent 100%)",
-          _dark:
-            "radial-gradient(ellipse 80% 100% at 50% 115%, {colors.surfaceTonal.a10} 0, {colors.surfaceTonal.a0} 60%, transparent 100%)",
+          _light: heroGradient("80% 100%", "50% 115%", "a50", "a70"),
+          _dark: heroGradient("80% 100%", "50% 115%", "a10", "a0"),
         },
         md: {
-          _light:
-            "radial-gradient(ellipse 60% 100% at 65% 65%, {colors.surfaceTonal.a50} 0, {colors.surfaceTonal.a70} 60%, transparent 100%)",
-          _dark:
-            "radial-gradient(ellipse 60% 100% at 65% 65%, {colors.surfaceTonal.a10} 0, {colors.surfaceTonal.a0} 60%, transparent 100%)",
+          _light: heroGradient("60% 100%", "65% 65%", "a50", "a70"),
+          _dark: heroGradient("60% 100%", "65% 65%", "a10", "a0"),
         },
       }}
       {...flexProps}
