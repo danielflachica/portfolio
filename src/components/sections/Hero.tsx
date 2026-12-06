@@ -84,10 +84,7 @@ const Hero = ({ ...flexProps }: FlexProps) => {
               borderColor="primary.a30"
               _hover={{ bg: "none", color: "fg" }}
             >
-              <a
-                href="/public/CV_Lachica, Daniel Philippe.pdf"
-                download="CV_Lachica, Daniel Philippe.pdf"
-              >
+              <a href="CV-Lachica-Daniel.pdf" download="CV-Lachica-Daniel.pdf">
                 Download CV
               </a>
             </Button>
