@@ -85,8 +85,8 @@ const Hero = ({ ...flexProps }: FlexProps) => {
               _hover={{ bg: "none", color: "fg" }}
             >
               <a
-                href="https://drive.google.com/file/d/1fFNHQwsPhSAGqG-mfOku_VbpA6RqUp8G/view?usp=sharing"
-                target="_blank"
+                href="/public/CV_Lachica, Daniel Philippe.pdf"
+                download="CV_Lachica, Daniel Philippe.pdf"
               >
                 Download CV
               </a>
