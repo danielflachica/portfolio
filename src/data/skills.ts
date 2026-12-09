@@ -50,6 +50,7 @@ const skillCategories: SkillCategory[] = [
       { label: "Vite", logo: logos.vite },
       { label: "Laravel Herd", logo: logos.herd },
       { label: "VS Code", logo: logos.vscode },
+      { label: "Claude Code", logo: logos.claude },
     ],
   },
   {

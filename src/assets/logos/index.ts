@@ -1,7 +1,8 @@
 /**
  *
  * All icons are from https://simpleicons.org/
- * and https://worldvectorlogo.com/
+ * https://worldvectorlogo.com/
+ * and https://allsvgicons.com/
  *
  */
 import react from "./react.svg";
@@ -39,6 +40,7 @@ import vite from "./vite.svg";
 import vscode from "./vscode.svg";
 import jquery from "./jquery.svg";
 import herd from "./herd.svg";
+import claude from "./claude.svg";
 
 export const logos = {
   react,
@@ -76,4 +78,5 @@ export const logos = {
   vscode,
   jquery,
   herd,
+  claude,
 };
