@@ -9,7 +9,7 @@ const workExperience: WorkExperience[] = [
     summary:
       "Designed and developed enterprise systems for clients in healthcare, operations, sanitation, logistics, marketing, and non-profits using Caspio's proprietary low-code platform",
     details: [
-      "Led 2 AI initiatives for internal operations: a Claude skill that translates customer requirements into interactive mockups, and a scheduled task that generates user story implementation plans for developers",
+      "Led 2 internal AI initiatives: a Claude skill that turns customer requirements into interactive mockups, and a scheduled task that drafts implementation plans from user stories",
       "Spearheaded full-stack development of the SET3 operations management app, working with frontend components and backend logic to improve responsiveness by 62%",
       "Optimized performance of a scheduling app for SAGE Services, a non-profit organization, improving average page speed load time by 67%",
       "Designed, developed, and tested features of a COVID-19 medical testing app for Snap Healthcare, resulting in a total of 830 additional billable hours for the company",
